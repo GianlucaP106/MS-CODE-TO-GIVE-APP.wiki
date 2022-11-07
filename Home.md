@@ -1,4 +1,4 @@
-Welcome to the GleanEasy wiki!
+# Welcome to the GleanEasy wiki!
 Here, you can find the links to the important sections of our repository!
 
 ## Code Page
