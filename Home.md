@@ -6,5 +6,5 @@ Here, you can find the links to the important sections of our repository!
 
 ## Project Management
 * [Domain Model](https://github.com/GianlucaP106/MS-CODE-TO-GIVE-APP/wiki/Domain-Model)
-* [Project Requirements]
+* [Project Requirements](https://github.com/GianlucaP106/MS-CODE-TO-GIVE-APP/wiki/Requirements)
  
