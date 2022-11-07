@@ -9,4 +9,6 @@
 ## Backend
 * java bootstrapped with Spring Boot
 * ORM: Hibernate
+
+## Database
 * Postgres SQL
