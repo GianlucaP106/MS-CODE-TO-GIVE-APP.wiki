@@ -1,0 +1,10 @@
+Welcome to the GleanEasy wiki!
+Here, you can find the links to the important sections of our repository!
+
+## Code Page
+* [Code](https://github.com/GianlucaP106/MS-CODE-TO-GIVE-APP)
+
+## Project Management
+* [Domain Model]
+* [Project Requirements]
+ 
